@@ -2,4 +2,4 @@
 
 2. 3D printed motor 2 in China, http://mc.dfrobot.com.cn/forum.php?mod=viewthread&tid=15399
 
-3. Ferro-Magnetic materials 
+3. Ferro-Magnetic materials https://www.proto-pasta.com/pages/magnetic-iron-pla
